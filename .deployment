@@ -1,0 +1,11 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# .deployment
+#
+# Tells Azure App Service's Kudu deployment engine which folder contains the
+# app that should be deployed.  We point it to /server because that is the
+# Express entry point AND the place where the React production build will be
+# copied (into server/public/) before pushing.
+# ─────────────────────────────────────────────────────────────────────────────
+
+[config]
+project = server
